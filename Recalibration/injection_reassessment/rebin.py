@@ -43,7 +43,7 @@ def make_plots(summary, output):
             ax.yaxis.set_major_formatter(PercentFormatter(1))
             ax.grid(alpha=0.25)
     axes[0, 0].legend(fontsize=7)
-    fig.supxlabel("Recalibrated injected magnitude")
+    fig.supxlabel("Injected magnitude")
     fig.supylabel("Recovery Rate")
     fig.savefig(output / "completeness.png", dpi=300)
     plt.close(fig)
