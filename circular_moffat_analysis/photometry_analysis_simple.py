@@ -320,7 +320,7 @@ def plot_number_counts(table, area, output, fit_range, header):
         label="Reference slope = 0.6",
     )
     ax.set(
-        xlabel="Limiting aperture magnitude, r",
+        xlabel="Aperture magnitude, r",
         ylabel=r"$\log_{10}[(N(<m)/(1\,\mathrm{deg}^{-2})]$",
         title="Observed cumulative counts",
     )
@@ -574,14 +574,15 @@ def save_counts_plot_with_error(
                 transform=ax.transAxes, va="top")
     if differential:
         ax.set(
-            xlabel="Aperture magnitude, r (bin centre)",
-            ylabel=r"$\log_{10}[(\Delta N)/(1\,\mathrm{deg}^{-2}\,\mathrm{mag}^{-1})]$",
+            xlabel="Aperture magnitude, r",
+            ylabel=r"$\log_{10}\left[\frac{d^2N}{dm\,d\Omega}"
+                   r"\,/\,(\mathrm{deg}^{-2}\,\mathrm{mag}^{-1})\right]$",
             title="Observed differential counts",
         )
     else:
         ax.set(
-            xlabel="Limiting aperture magnitude, r",
-            ylabel=r"$\log_{10}[(N(<m))/(1\,\mathrm{deg}^{-2})]$",
+            xlabel="Aperture magnitude, r",
+            ylabel=r"$\log_{10}[N/(\mathrm{deg}^{-2})]$",
             title="Observed cumulative counts",
         )
     ax.grid(alpha=0.25)

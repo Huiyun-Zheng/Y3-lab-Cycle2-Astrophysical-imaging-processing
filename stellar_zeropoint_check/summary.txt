@@ -1,0 +1,16 @@
+N=11. Electron/s ZP median 26.5672; bootstrap median 16/84% [26.54280847 26.57431152]; stellar scatter (1.4826 MAD) 0.0362.
+ADU/s equivalent 25.3388.
+Radius 5 pix: median zero point 26.2980
+Radius 8 pix: median zero point 26.4844
+Radius 12 pix: median zero point 26.5672
+Radius 16 pix: median zero point 26.5996
+PS1 direct r: N=11, median 26.5504
+Gaia on PS1 subset: N=11, median 26.5672
+Gaia separation < 0.25 arcsec: N=10, median 26.5607
+Peak < 18000 ADU: N=10, median 26.5702
+Neighbour > 30 pixels: N=4, median 26.5737
+Bluer half: N=6, median 26.5400
+Redder half: N=5, median 26.5750
+Original: shift +0.0000, counts [20, 30, 55, 92, 143], total 340, ratio 2.075
+Gain conversion: shift +1.2284, counts [4, 10, 21, 26, 42], total 103, ratio 0.629
+Stellar calibration: shift +1.2672, counts [2, 11, 22, 25, 42], total 102, ratio 0.623

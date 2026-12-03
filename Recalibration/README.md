@@ -1,0 +1,12 @@
+# Recalibrated aperture counts
+
+Run the scripts below from the project root in order. All outputs are written under Recalibration. The observed mosaic and existing refined detections are read from their original locations.
+
+1. `python3 -B Recalibration/circular_moffat_analysis/photometry_analysis_simple.py` fits circular Moffat widths to r ≤ 23, classifies to r ≤ 22, and computes cumulative and differential counts in 0.5 mag steps. The fitted interval is 19.5–23. Aperture counts retain unknowns and exclude star candidates.
+2. `python3 -B Recalibration/injection_reassessment/rebin.py` reassigns the original 5,100 injections to recalibrated half-magnitude bins using the local original_recovery.ecsv. Both magnitudes receive the gain-based zero-point shift. The original selection flags are preserved. The recovery plots show fully covered bins.
+3. `MPLBACKEND=Agg python3 -B Recalibration/euclidean_slope_recovery/euclidean_slope_recovery.py` uses the same original trials with recalibrated magnitudes and the current observed fit bins. Recovery is weighted by the assumed Euclidean magnitude distribution; the error comes from 1,000 stratified bootstrap draws. Counts in each curve are normalized to the first fitted bin.
+4. `python3 -B Recalibration/literature/compare_counts.py` plots the full positive-density observed range with its Monte Carlo error bars and the full tabulated ranges for the four previously compared surveys. Curves are plotted at their own bin centres with absolute density, in galaxies per square degree per magnitude. Our stellar rejection and aperture photometry differ from the literature selections and flux definitions. Apparent agreement at the faint end should be interpreted alongside the completeness curves.
+
+The shared calibration converts the header zero point 25.30 to an electron-rate zero point of 26.528404 using the gain of 3.1 electrons/ADU. Both observed and injected photometry use the same convention, with 720 s exposure.
+
+Literature data: Yasuda et al. (2001), northern stripe, [Table 2](https://arxiv.org/pdf/astro-ph/0105545#page=44), including the final tabulated point at 21.25 beyond the authors' quoted reliable limit of 21. Arnouts, McCracken and Capak use every entry in their respective blocks in the [Durham r_AB compilation](https://astro.dur.ac.uk/~nm/pubhtml/counts/r_abdata.txt). The compilation's AB-scale passband approximations are retained. Individual galaxies have not been colour-transformed. The bright and faint limits differ across surveys.

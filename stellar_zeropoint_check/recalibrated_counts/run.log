@@ -1,0 +1,21 @@
+Circular Moffat fits: 0/403
+Circular Moffat fits: 100/403
+Circular Moffat fits: 200/403
+Circular Moffat fits: 300/403
+Circular Moffat fits: 400/403
+Aperture uncertainties: 1000/5114
+Aperture uncertainties: 2000/5114
+Aperture uncertainties: 3000/5114
+Aperture uncertainties: 4000/5114
+Aperture uncertainties: 5000/5114
+Usable photometry: 5114
+Reference candidates: 21
+Likely stars removed: 35
+Remaining sources: 5079
+Descriptive slope: 0.416023
+Area: 0.052607 deg^2
+Outputs: /Users/doriks-/Library/CloudStorage/OneDrive-ImperialCollegeLondon/lab year 3/Cycle2 Astrophysical imaging processing/stellar_zeropoint_check/recalibrated_counts
+Cumulative slope: 0.416023 +/- 0.0334690
+Differential slope: 0.400493 +/- 0.0451047
+Simple aperture [ 7 16 28 29 48] 0.7812998550606723
+Galaxy Petrosian [ 4 10 21 26 42] 0.6287022271191347

@@ -1,0 +1,36 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: catalogue, datatype: string}
+# - {name: redshift_type, datatype: string}
+# - {name: radius_arcsec, datatype: float64}
+# - {name: remaining_matches, datatype: int64}
+# schema: astropy-2.0
+catalogue redshift_type radius_arcsec remaining_matches
+SWIRE_full spec 0.7 17
+SWIRE_full phot 0.7 1505
+SWIRE_full spec 1.0 18
+SWIRE_full phot 1.0 1664
+SWIRE_full spec 1.5 20
+SWIRE_full phot 1.5 1752
+SWIRE_previous spec 0.7 16
+SWIRE_previous phot 0.7 1454
+SWIRE_previous spec 1.0 17
+SWIRE_previous phot 1.0 1608
+SWIRE_previous spec 1.5 19
+SWIRE_previous phot 1.5 1692
+SWIRE_previous_reference spec 0.7 17
+SWIRE_previous_reference spec 1.0 18
+SWIRE_previous_reference spec 1.5 20
+LoTSS_DR1 spec 0.7 17
+LoTSS_DR1 phot 0.7 3908
+LoTSS_DR1 spec 1.0 18
+LoTSS_DR1 phot 1.0 4162
+LoTSS_DR1 spec 1.5 20
+LoTSS_DR1 phot 1.5 4259
+DESI_DR1 spec 0.7 8
+DESI_DR1 spec 1.0 10
+DESI_DR1 spec 1.5 10
+SDSS_DR17 spec 0.7 7
+SDSS_DR17 spec 1.0 8
+SDSS_DR17 spec 1.5 9
